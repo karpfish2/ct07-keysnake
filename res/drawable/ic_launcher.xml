@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Змейка из ЖК-пикселей и еда-ромб на оливковом «экране». Все контуры одного направления обхода (fillType на API 23 нет). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#FFAEBF8E"
+        android:pathData="M14,2h20a12,12 0 0 1 12,12v20a12,12 0 0 1 -12,12h-20a12,12 0 0 1 -12,-12v-20a12,12 0 0 1 12,-12z" />
+    <!-- тень пикселей -->
+    <path android:fillColor="#401E2A14"
+        android:pathData="M8,20h5v5h-5zM14,20h5v5h-5zM20,20h5v5h-5zM20,26h5v5h-5zM20,32h5v5h-5zM26,32h5v5h-5zM32,32h5v5h-5zM38,32h5v5h-5zM34,10h2v2h-2zM32,12h2v2h-2zM36,12h2v2h-2zM34,14h2v2h-2z" />
+    <path android:fillColor="#FF1E2A14"
+        android:pathData="M7,19h5v5h-5zM13,19h5v5h-5zM19,19h5v5h-5zM19,25h5v5h-5zM19,31h5v5h-5zM25,31h5v5h-5zM31,31h5v5h-5zM37,31h5v5h-5zM33,9h2v2h-2zM31,11h2v2h-2zM35,11h2v2h-2zM33,13h2v2h-2z" />
+</vector>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Весь экран рисует один View, поэтому фон окна не нужен (нет лишнего overdraw).
+         Без строки состояния: полю достаётся вся высота экрана 240×320. -->
+    <style name="Theme.KeySnake" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+</resources>
